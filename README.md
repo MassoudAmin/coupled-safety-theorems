@@ -52,6 +52,10 @@ On December 18, 2026, with Python 3 and pandapower 3.5.6, all six scripts ran an
 
 A large language model (Claude, Anthropic) assisted in writing the simulation code. The author verified the results and takes full responsibility for the content.
 
+## License
+
+MIT License; see `LICENSE`.
+
 ## Contact
 
 S. Massoud Amin, University of Minnesota. Email: amin@umn.edu
